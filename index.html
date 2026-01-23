@@ -1,0 +1,30 @@
+<!-- Add items to their cart dynamically.
+View the items they have added, along with their prices and quantities.
+Update the quantity of items in the cart, reflecting real-time price changes. (confused on what this means)
+Remove items from the cart. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Dynamic Shopping Cart</title>
+</head>
+<body>
+  <div class="container" id="app_container">
+    <h1>Dynamic Shopping Cart</h1>
+    <div id="product-container">
+      <input type="text" id="product-name" placeholder="Product Name">
+      <p>$</p><input type="number" id="product-price" placeholder="Product Price $">
+      <input type="number" id="product-quanity" placeholder="1">
+      <button id="add-product">Add Product</button>
+     </div>
+    <ul id="cart"></ul>
+    <h3>Total: $<span id="total-price">0</span></h3>
+     <button type="delete" id="delete-button"> Clear List</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
