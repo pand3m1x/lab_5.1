@@ -1,6 +1,6 @@
 // [] Add items to their cart dynamically.
 // [] View the items they have added, along with their prices and quantities.
-// [] Update the quantity of items in the cart, reflecting real-time price changes.
+// [] Update the quantity of items in the cart, reflecting real-time price changes. ((OOOOOHHHH, this is what the review question meant...))
 // [] Remove items from the cart.
 
 const productNameInput = document.getElementById('product-name');
